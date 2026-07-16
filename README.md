@@ -1,7 +1,7 @@
 # FlowSync – Supply Chain Planning & Scheduling System
 
 A modern, real-time supply chain planning dashboard built with React, TypeScript, and Vite.
-
+Just click on the link and get access to the project - https://flowsync-supply-chain-yjmi.vercel.app/
 ## Features
 
 - **Dashboard** – KPI cards, demand vs supply charts, inventory health donut, parts below reorder level
